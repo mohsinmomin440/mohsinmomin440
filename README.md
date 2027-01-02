@@ -40,7 +40,7 @@ I build web apps, mobile apps and the backends behind them.
 | 💰 **[Pocketly](https://github.com/mohsinmomin440/pocketly-expense-tracker)** · [Website](https://pocketly-98p.pages.dev) | Private, offline expense tracker and budget app | Flutter |
 | 🤖 **[StudyMate AI](https://github.com/mohsinmomin440/studymate-ai)** · [Download](https://github.com/mohsinmomin440/studymate-ai/releases/latest) | AI notes summary, flashcards, study planner and focus timer | Flutter, Supabase, Gemini |
 | 📊 **[ClientFlow](https://github.com/mohsinmomin440/ClientFlow)** · [Live](https://clientflow-crm-pi.vercel.app) | Multi-tenant CRM with deal pipelines and analytics | Next.js, TypeScript, PostgreSQL |
-| 🧰 **[Nexora](https://github.com/mohsinmomin440/nexora-studio)** · [Live](https://nexora-hub-io.vercel.app) | 16 browser tools, an AI studio and a user workspace | Next.js, Supabase |
+| 📋 **[TeamFlow](https://github.com/mohsinmomin440/TeamFlow)** · [Live](https://teamflow-ten-phi.vercel.app) | Live team task board with a forecast of the finish date | React, Node.js, PostgreSQL |
 | 🎓 **[College ERP](https://github.com/mohsinmomin440/college-erp)** | Admissions, attendance, timetable, fees and reports | Laravel, Livewire |
 | 🎵 **[Kreo](https://github.com/mohsinmomin440/Kreo)** | Discord music bot with a web dashboard | Node.js, Next.js |
 
